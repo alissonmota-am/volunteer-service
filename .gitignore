@@ -6,3 +6,11 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Terraform (infra/)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+tfplan
+.terraform.lock.hcl
