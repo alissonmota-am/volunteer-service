@@ -9,6 +9,6 @@ FROM python:3.11-slim
 WORKDIR /app
 COPY --from=builder /opt/venv /opt/venv
 ENV PATH="/opt/venv/bin:$PATH"
-COPY app.py .
+COPY *.py ./
 EXPOSE 8083
 CMD ["gunicorn", "--bind", "0.0.0.0:8083", "app:app"]
